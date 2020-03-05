@@ -10,6 +10,17 @@ Project: The Main Purpose of the project is to Deploy the developed rails applic
 ![image](https://user-images.githubusercontent.com/39694510/76011060-c9c7b500-5ec8-11ea-8614-72b375a8f988.png)
 
 ![image](https://user-images.githubusercontent.com/39694510/76011087-d946fe00-5ec8-11ea-91c5-6916430b4d5e.png)
+We use the following commands to push the created image to the docker hub repository
+
+1.docker login
+
+2.docker build -t xyz .
+
+3.docker-compose up
+
+4.docker tag xxxxxxx name/repository:latest
+
+5.docker push name/repository
 
 ![image](https://user-images.githubusercontent.com/39694510/76011191-05fb1580-5ec9-11ea-86ed-e1279c1e9efe.png)
 
@@ -57,12 +68,13 @@ Implemented Everything
 Youtube URL:
 
 # Section 5
-### Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
+Special Issue 1 
+When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
 # Section 6
+Special Issue 2
 The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
 
-Diff between EC2 and EBS
-EC2 vs ElasticBeanstalk
+# Diff between EC2 and EBS
 
 In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
 
