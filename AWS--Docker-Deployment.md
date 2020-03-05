@@ -7,5 +7,40 @@ Project: The Main Purpose of the project is to Deploy the developed rails applic
 
 
 **# Section 2:**
+![image](https://user-images.githubusercontent.com/39694510/76011060-c9c7b500-5ec8-11ea-8614-72b375a8f988.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011087-d946fe00-5ec8-11ea-91c5-6916430b4d5e.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011191-05fb1580-5ec9-11ea-86ed-e1279c1e9efe.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011209-0e535080-5ec9-11ea-91db-57a093b294f4.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011230-16ab8b80-5ec9-11ea-89f3-886b9d08a10d.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011283-2a56f200-5ec9-11ea-9fbe-ee8f8a5f7eff.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011302-33e05a00-5ec9-11ea-81d5-15be3a7ddc5a.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011339-435fa300-5ec9-11ea-93bd-af84de9e850b.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011361-4ce90b00-5ec9-11ea-83b3-4b3e48bfa943.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011479-80c43080-5ec9-11ea-8fd6-1f84ee9a1f60.png)
+
+
+![image](https://user-images.githubusercontent.com/39694510/76011501-8a4d9880-5ec9-11ea-952c-4672ade2b827.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011514-95a0c400-5ec9-11ea-8ae0-6d0bf7f8b97e.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011555-a2bdb300-5ec9-11ea-862a-e8b088406c94.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011584-ac471b00-5ec9-11ea-8f4c-b7a6352c6288.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011608-b5d08300-5ec9-11ea-88ab-bb9a9d896a76.png)
+
+![image](https://user-images.githubusercontent.com/39694510/76011629-bd902780-5ec9-11ea-953a-062ad1a1be45.png)
+
+
+
 
 
