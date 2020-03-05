@@ -31,6 +31,13 @@ Project: The Main Purpose of the project is to Deploy the developed rails applic
 ![image](https://user-images.githubusercontent.com/39694510/76011501-8a4d9880-5ec9-11ea-952c-4672ade2b827.png)
 
 ![image](https://user-images.githubusercontent.com/39694510/76011514-95a0c400-5ec9-11ea-8ae0-6d0bf7f8b97e.png)
+Using these commands we install docker onto the instance and then pull it from the docker hub
+
+1.sudo snap install docker
+
+2.docker run -d -p 3000:3000 name/repository:latest
+
+3.docker pull name/repository
 
 ![image](https://user-images.githubusercontent.com/39694510/76011555-a2bdb300-5ec9-11ea-862a-e8b088406c94.png)
 
@@ -39,6 +46,27 @@ Project: The Main Purpose of the project is to Deploy the developed rails applic
 ![image](https://user-images.githubusercontent.com/39694510/76011608-b5d08300-5ec9-11ea-88ab-bb9a9d896a76.png)
 
 ![image](https://user-images.githubusercontent.com/39694510/76011629-bd902780-5ec9-11ea-953a-062ad1a1be45.png)
+
+# Section 3
+
+The Application deployed successfully and it is up
+Implemented Everything
+
+# Section 4
+
+Youtube URL:
+
+# Section 5
+### Special Issue 1 When an instance stops running we can freeze it by using AMIs (Amazon Machine Image). This will store a state of the application and there won't be any data loss. For Complete implementation we need to create an Amazon S3 bucket and export this EC2 image to it. However, our account is free tier so this is not possible.
+# Section 6
+The solution to IP address changing is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
+
+Diff between EC2 and EBS
+EC2 vs ElasticBeanstalk
+
+In Amazon EC2 the user has to do most of the installation (of ruby, gems, etc.) and push/pull of images. In ElasticBeanstalk this is done automatically. Another difference is that EBS is completely free of cost unlike EC2.
+
+Project Status Successfully completed project. Indcluded all aspects - Docker push, Amazon Instance, Image pull and Application run.
 
 
 
