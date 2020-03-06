@@ -4,6 +4,7 @@ Project: The Main Purpose of the project is to Deploy the developed rails applic
 		   
  Youtube Url:
 https://www.youtube.com/watch?v=IfGozzZvSLA
+
 Application Url (AWS):
 http://34.228.220.35:3000/user/index
 
